@@ -1,0 +1,56 @@
+{
+  "suffixes": [
+    {
+      "label": "-ed",
+      "group": "Inflection",
+      "mean_rank": 8525.266666666666,
+      "median_rank": 11.0,
+      "mean_logp": -7.1060207531477015,
+      "se_logp": 1.229967237913977,
+      "top1": 10,
+      "n": 30
+    },
+    {
+      "label": "-ing",
+      "group": "Inflection",
+      "mean_rank": 281.56666666666666,
+      "median_rank": 7.5,
+      "mean_logp": -4.158121269196272,
+      "se_logp": 0.6629771235073691,
+      "top1": 13,
+      "n": 30
+    },
+    {
+      "label": "-ly",
+      "group": "Derivation",
+      "mean_rank": 420.5,
+      "median_rank": 275.5,
+      "mean_logp": -11.44008183479309,
+      "se_logp": 0.6493982615129434,
+      "top1": 0,
+      "n": 20
+    },
+    {
+      "label": "-ness",
+      "group": "Derivation",
+      "mean_rank": 941.25,
+      "median_rank": 94.5,
+      "mean_logp": -8.165744543075562,
+      "se_logp": 0.954478627028451,
+      "top1": 0,
+      "n": 20
+    }
+  ],
+  "templates": {
+    "-ed": "Yesterday he walked and {nonce}",
+    "-ing": "He is walking and {nonce}",
+    "-ly": "He is {adj}",
+    "-ness": "His {adj}"
+  },
+  "n_prompts": {
+    "-ed": 30,
+    "-ing": 30,
+    "-ly": 20,
+    "-ness": 20
+  }
+}
